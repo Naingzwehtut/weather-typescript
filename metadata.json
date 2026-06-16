@@ -1,0 +1,6 @@
+{
+  "name": "Weather Dashboard",
+  "description": "A modern weather dashboard featuring current conditions, a 5-day forecast, interactive charts, statistics, and theme configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
